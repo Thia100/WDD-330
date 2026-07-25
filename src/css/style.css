@@ -442,3 +442,9 @@ footer {
   background-color: #b52b27;
   transform: scale(1.1);
 }
+
+.old-price {
+  color: gray;
+  text-decoration: line-through;
+  margin-bottom: 0.25rem;
+}
